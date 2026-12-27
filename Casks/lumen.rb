@@ -1,6 +1,6 @@
 cask "lumen" do
-  version "0.7.1"
-  sha256 "63cc8c722f3e7b60901c610bbc8f316e60687227dca2cbeea0af9a92f31f5b92"
+  version "0.7.2"
+  sha256 "8350187caefcb1225d538e18b786076f90a2918cef3c3e174f83423156ddb8a7"
 
   url "https://github.com/prasenjit-net/lumen-editor/releases/download/v#{version}/Lumen-v#{version}-macos-ARM64.dmg"
   name "Lumen"
