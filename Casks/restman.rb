@@ -1,6 +1,6 @@
 cask "restman" do
-  version "0.2.0"
-  sha256 "15d8bedb96045b0663995fbc64d6dc8dd74c62ad0424c16d6ea08ebed56d47c6"
+  version "0.3.0"
+  sha256 "57cf350c4bea859a9f267401eef621bfbaa6d2b8b2cd4c619a77b73f5cd13e9b"
 
   url "https://github.com/prasenjit-net/restman/releases/download/v#{version}/Restman-v#{version}-macos-ARM64.dmg"
   name "Restman"
